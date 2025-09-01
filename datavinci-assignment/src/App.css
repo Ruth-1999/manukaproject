@@ -1,0 +1,183 @@
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.product-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.optimise-header {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  align-items: space-between;
+}
+.product-image {
+  height: 250px;
+  width: 250px;
+}
+
+.product-info h2 {
+  margin: 0.5rem 0;
+}
+
+.product-info button {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.info-box {
+  background-color: #f3f3f3;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.desktop-extra {
+  margin-top: 2rem;
+}
+
+.price-section {
+  display: flex;
+  flex-direction: row;
+  align-items: space-between;
+}
+
+.price-box {
+  background: #edc80e;
+  color: white;
+  padding: 10px;
+  border-radius: 25px;
+  border-width: none;
+}
+.price-box-2 {
+  border-radius: 25px;
+  border-color: #edc80e;
+  background-color: white;
+  border-width: 2px;
+  padding: 10px;
+}
+.add-to-cart {
+  margin-top: 1rem;
+  padding: 0.7rem;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+/* ===================== Responsive for Desktop ===================== */
+.navbar {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 0.75rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+
+/* Cart */
+.cart-icon {
+  font-size: 1.5rem;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: block;
+  cursor: pointer;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: #4b0082;
+  margin: 4px 0;
+  transition: 0.4s;
+}
+
+/* Links */
+.nav-links {
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  background-color: white;
+  padding: 1rem;
+  text-align: center;
+  border-top: 1px solid #ccc;
+}
+
+.nav-links li {
+  list-style: none;
+  cursor: pointer;
+}
+
+/* Show menu when active */
+.nav-links.active {
+  display: flex;
+}
+
+/* ===== Desktop View ===== */
+@media (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex !important;
+    flex-direction: row;
+    position: static;
+    padding: 0;
+    background: none;
+    gap: 1.5rem;
+  }
+}
+
+li {
+  list-style: none;
+}
+@media (min-width: 768px) {
+  .product-header {
+    flex-direction: row;
+    text-align: left;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .desktop-extra {
+    display: block;
+  }
+
+  .product-image {
+    max-width: 300px;
+  }
+}
+.logo-image {
+}
+
+.size-image {
+  height: 75px;
+  width: 75px;
+  padding: 25px;
+  margin: 20px;
+}
